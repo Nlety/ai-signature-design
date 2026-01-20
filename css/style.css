@@ -1,0 +1,41 @@
+* {
+    font-family: 'Inter', sans-serif;
+}
+
+#settings-modal.show {
+    display: flex;
+}
+
+.signature-text {
+    font-family: 'Ma Shan Zheng', cursive;
+    letter-spacing: 0.2em;
+}
+
+.style-btn.active {
+    background: linear-gradient(to right, rgb(180, 83, 9), rgb(87, 83, 78));
+    color: white;
+}
+
+.variant-card {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 1rem;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s;
+    border: 2px solid transparent;
+}
+
+.variant-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+}
+
+.variant-card.selected {
+    border-color: rgb(180, 83, 9);
+}
+
+.variant-card .variant-text {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}

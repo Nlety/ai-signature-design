@@ -1,0 +1,7 @@
+{
+    "name": "ai-signature-design",
+    "entry": "./edge-functions/signature-storage.js",
+    "assets": {
+        "directory": "./"
+    }
+}
